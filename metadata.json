@@ -1,0 +1,6 @@
+{
+  "name": "SCAMGRAPH",
+  "description": "AI-powered digital fraud investigation platform that extracts entities and maps connected scam patterns across suspicious SMS, WhatsApp, email, and delivery messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
